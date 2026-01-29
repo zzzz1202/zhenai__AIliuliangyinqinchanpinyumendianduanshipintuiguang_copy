@@ -1,0 +1,16 @@
+{
+  "name": "AI流量引擎：产品与门店短视频推广的副本",
+  "description": "",
+  "version": "0.0.4",
+  "main": "main",
+  "input": "src",
+  "output": "out",
+  "schema": {
+    "url": "https://cleword.cn/modelling/surfer/schema"
+  },
+  "system": {
+    "name": "Surfer",
+    "url": "https://cleword.cn/client/surfer/#/system"
+  },
+  "cover": "https://static.cleword.cn/uploads/5895f0c1/84aZerPXRFI-oCPsB8rLY.webp.png"
+}
